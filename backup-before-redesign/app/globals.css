@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  /* Brand tokens from the redesign brief, section 8 */
+  --color-maroon: #981c20;
+  --color-deep: #5c1013;
+  --color-night: #35090b;
+  --color-ink: #1f1f1f;
+  --color-slate: #5f6368;
+  --color-paper: #f6f4f1;
+  --color-rule: #e3ded7;
+  --color-ochre: #c69c3a;
+  --color-blush: #f3dede;
+  --font-sans: var(--font-noto-sans), var(--font-noto-sans-ne), system-ui, sans-serif;
+  --font-serif: var(--font-noto-serif), var(--font-noto-serif-ne), Georgia, serif;
+  --font-heading: var(--font-noto-serif), var(--font-noto-serif-ne), Georgia, serif;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f1f1f;
+  --card: #ffffff;
+  --card-foreground: #1f1f1f;
+  --popover: #ffffff;
+  --popover-foreground: #1f1f1f;
+  --primary: #981c20;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f4f1;
+  --secondary-foreground: #1f1f1f;
+  --muted: #f6f4f1;
+  --muted-foreground: #5f6368;
+  --accent: #f6f4f1;
+  --accent-foreground: #981c20;
+  --destructive: #b42318;
+  --border: #e3ded7;
+  --input: #d6d0c7;
+  --ring: #c69c3a;
+  --radius: 0.625rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scroll-padding-top: 6rem; /* keeps focused and linked content clear of the sticky header */
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ochre);
+    outline-offset: 2px;
+  }
+  :lang(ne) {
+    line-height: 1.7;
+    letter-spacing: 0;
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}
+
+/* Gentle rise on scroll, without JavaScript; skipped where unsupported or unwanted. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0.25;
+    translate: 0 28px;
+  }
+}
+
+/* Home hero text. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-rise {
+    animation: hero-rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+}
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-fade {
+    animation: hero-fade 0.9s ease both;
+  }
+}
+@keyframes hero-fade {
+  from {
+    opacity: 0;
+  }
+}

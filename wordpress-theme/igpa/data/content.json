@@ -1,0 +1,803 @@
+{
+ "areas": [
+  {
+   "slug": "investment",
+   "name": "Investment, Finance and Entrepreneurship",
+   "line": "Foreign investment, alternative finance, banking and the enterprises that create jobs.",
+   "intro": "Growth is the strongest lever against poverty, but it has to come with productivity, jobs, skills and inclusion. We work on foreign direct investment, alternative finance, banking and entrepreneurship, and on strategies that help enterprises start, grow and reach finance.",
+   "qs": [
+    "What stops Nepal's high-potential small firms from growing?",
+    "How can finance reach farmers, women entrepreneurs and enterprises outside the Kathmandu Valley?",
+    "What would make Nepal a credible destination for long-term foreign investment?"
+   ],
+   "experts": [
+    "manoj-paudel",
+    "rewat-karki",
+    "purushottam-ojha",
+    "tapendra-chand"
+   ]
+  },
+  {
+   "slug": "technology",
+   "name": "Technology, Data and AI",
+   "line": "Data for public decisions, digital public infrastructure, AI in government and power for compute.",
+   "intro": "Technology is changing how governments decide and deliver. We work on data for public decisions, digital public infrastructure, the governance of AI, and what Nepal’s hydropower could mean for computing in the AI era. Our work here began in 2023, with the data needs of provincial governments and the case for data-driven policymaking.",
+   "qs": [
+    "What data do Nepal’s federal, provincial and local governments need, and who should hold it?",
+    "How should government use AI, and how should AI itself be governed?",
+    "Can Himalayan hydropower become the base for data centres and AI, and what would the law need to change?"
+   ],
+   "experts": [
+    "manoj-paudel",
+    "sambridh-ghimire",
+    "busan-prasain"
+   ]
+  },
+  {
+   "slug": "institutions",
+   "name": "Institutions, State and Government",
+   "line": "Public services, budgets and procurement, and how citizens take part in politics.",
+   "intro": "We work in three areas: the delivery of services to marginalised communities, budgeting and public financial management, and citizens' participation in political processes. We treat institutional development as central to development itself.",
+   "qs": [
+    "How can public money, from procurement to provincial budgets, be spent more openly?",
+    "What data do provincial and local governments need to decide well, and how do they get it?",
+    "How does federalism work in practice, across the three tiers of government?"
+   ],
+   "experts": [
+    "mahashram-sharma",
+    "sambridh-ghimire",
+    "vijay-kant-karna",
+    "busan-prasain"
+   ]
+  },
+  {
+   "slug": "environment",
+   "name": "Environment and Sustainable Development",
+   "line": "Infrastructure, climate and disaster risk, cities and public–private partnerships.",
+   "intro": "We study the obstacles to and opportunities for the Sustainable Development Goals, with particular attention to infrastructure: resilience, climate change, disaster risk, conservation, urbanisation, local economic development and public–private partnerships.",
+   "qs": [
+    "How can weather and disaster warnings reach the people who need them in time?",
+    "How should Nepal finance and deliver infrastructure through public–private partnerships?",
+    "What does local economic development look like in Nepal's fast-growing cities?"
+   ],
+   "experts": [
+    "krishna-paudel",
+    "tapendra-chand",
+    "manoj-paudel"
+   ]
+  },
+  {
+   "slug": "human-development",
+   "name": "Human Development, Behaviour and Policy",
+   "line": "Health, education, skills and protection, judged by how people actually decide.",
+   "intro": "We work on capabilities and human capital: health, education, skills, employment and social mobility. Drawing on how people actually make decisions, we assess past, present and proposed policies and recommend interventions that work.",
+   "qs": [
+    "Why do children still end up trafficked or in forced labour, and who has the power to stop it?",
+    "What makes education and skills policy deliver jobs?",
+    "How can inclusion move from policy text to who is served?"
+   ],
+   "experts": [
+    "anuja-upadhyay",
+    "nischala-arjal",
+    "mahashram-sharma",
+    "manisha-gadtaula"
+   ]
+  },
+  {
+   "slug": "globalisation",
+   "name": "Globalisation, Diplomacy and Strategic Affairs",
+   "line": "What a changing world means for a country between two of its largest economies.",
+   "intro": "Nepal sits between two of the world’s largest economies. We follow global developments and what they mean for Nepal: geo-strategy, security, diplomacy and international relations.",
+   "qs": [
+    "What does a changing balance between India, China and the West mean for Nepal's choices?",
+    "How can trade and investment agreements serve Nepal's development?",
+    "How should Nepal's foreign policy serve its economy?"
+   ],
+   "experts": [
+    "vijay-kant-karna",
+    "purushottam-ojha",
+    "anuj-tiwari",
+    "ajay-khanal"
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "slug": "child-trafficking-pea",
+   "image": "/projects/child-trafficking-pea.jpg",
+   "title": "Political Economy Analysis of Child Trafficking in Nepal",
+   "area": "human-development",
+   "client": "The Asia Foundation",
+   "period": "2025–26",
+   "sort": 2026,
+   "status": "Fieldwork 28 Oct 2025 – 9 Jan 2026",
+   "map": "map-trafficking.png",
+   "where": "Sindhupalchowk, Pokhara, Nepalgunj, Kathmandu",
+   "summary": "A political economy analysis of child trafficking in three areas: the adult entertainment sector, cross-border trafficking and forced child labour. The scope was expanded to six additional key informant interviews in Nepalgunj on cross-border trafficking.",
+   "methods": [
+    "Federal-level interviews",
+    "Transcription, translation, coding and analysis",
+    "Stakeholder validation",
+    "Final report with stakeholder mapping and targeted recommendations"
+   ]
+  },
+  {
+   "slug": "weather-forecasting-pea",
+   "image": "/projects/weather-forecasting-pea.jpg",
+   "title": "Political Economy Analysis of Weather Forecasting Capacity and Communication in Nepal",
+   "area": "environment",
+   "client": "Mercy Corps (SAAN project)",
+   "period": "2025",
+   "sort": 2025,
+   "status": "Completed",
+   "summary": "An assessment of the political, institutional and financial barriers facing Nepal's National Hydrological and Meteorological Services. The findings were framed to inform strategic planning, reform and partnerships for weather forecasting and its communication.",
+   "methods": [
+    "Investment in early warning",
+    "Cost–benefit analysis",
+    "External dependencies",
+    "Institutional power dynamics"
+   ]
+  },
+  {
+   "slug": "bank-sathi-guideline",
+   "image": "/projects/bank-sathi-guideline.jpg",
+   "title": "Guideline of Bank Sathi for Financial Inclusion in Nepal",
+   "area": "investment",
+   "client": "Heifer, with Aadhyanta",
+   "period": "2024",
+   "sort": 2024,
+   "status": "Completed",
+   "summary": "A single, consolidated guideline for Bank Sathi, the field agents who help farmers open bank accounts, prepare loan applications and documentation, and access financial services despite legal and institutional hurdles. It sets out a common framework for activities, training and selection criteria.",
+   "methods": [
+    "Open bank accounts",
+    "Prepare loan applications and documentation",
+    "Access financial services"
+   ]
+  },
+  {
+   "slug": "national-pride-procurement",
+   "image": "/projects/national-pride-procurement.jpg",
+   "title": "Examining the Public Procurement Process of National Pride Projects",
+   "area": "institutions",
+   "client": "National Democratic Institute (NED funding)",
+   "period": "Dec 2023 – Oct 2024",
+   "sort": 2024.5,
+   "status": "Completed",
+   "summary": "An examination of transparency and accountability in the public procurement of Nepal's National Pride Projects, and of the importance of open contracting for public expenditure. Findings were taken to high-level stakeholders and key ministries to press for reform.",
+   "methods": [
+    "Public expenditure tracking survey",
+    "Political economy analysis",
+    "Policy-level review"
+   ]
+  },
+  {
+   "slug": "koshi-agribusiness",
+   "image": "/projects/koshi-agribusiness.jpg",
+   "title": "Investigation of the Agribusiness Sector in Koshi Province",
+   "area": "investment",
+   "client": "Swisscontact, with Aadhyanta",
+   "period": "2023",
+   "sort": 2023,
+   "status": "Completed",
+   "map": "map-koshi.png",
+   "where": "Koshi Province",
+   "summary": "A study of the value chains of four products (maize, dairy, cardamom and processed vegetables) to identify policy and financing issues facing agribusiness. Interviews with more than 20 past participants assessed the effectiveness of business development services.",
+   "methods": [
+    "Literature review",
+    "Key informant interviews",
+    "Focus group discussions with associations and cooperatives"
+   ]
+  },
+  {
+   "slug": "provincial-data-needs",
+   "image": "/projects/provincial-data-needs.jpg",
+   "title": "Provincial Data Needs and Policy Dialogues",
+   "area": "institutions",
+   "also": [
+    "technology"
+   ],
+   "client": "The Asia Foundation, with FACTS Nepal",
+   "period": "2023",
+   "sort": 2023.5,
+   "status": "Completed",
+   "map": "map-provinces.png",
+   "where": "Madhesh, Lumbini, Karnali",
+   "summary": "With FACTS Nepal, the Institute assessed the data needs of the provincial governments of Madhesh, Lumbini and Karnali. A series of provincial policy dialogues, informed by computer-assisted telephone interviewing (CATI), then brought stakeholders together on the role of data in policymaking.",
+   "methods": [
+    "Data needs assessment",
+    "CATI survey",
+    "Provincial policy dialogues",
+    "Policy briefs and provincial position papers"
+   ]
+  },
+  {
+   "slug": "enterprise-growth",
+   "image": "/projects/enterprise-growth.jpg",
+   "title": "A Study on Enterprise Growth Characteristics in Nepal",
+   "area": "investment",
+   "client": "Ministry of Industry, Commerce and Supplies; ILO funding",
+   "period": "2022",
+   "sort": 2022,
+   "status": "Completed",
+   "map": "map-corridors.png",
+   "where": "Koshi, Siddhartha and Mahendra highway corridors",
+   "summary": "A study of the challenges facing high-growth-potential MSMEs, to help the Ministry confirm or adjust its entrepreneurship and MSME policies and programmes. The Institute surveyed more than 425 enterprises on three transport corridors.",
+   "methods": [
+    "Enterprise survey (425+)",
+    "Three corridors: Koshi, Siddhartha, Mahendra highways"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "slug": "manoj-paudel",
+   "name": "Manoj Paudel",
+   "role": "Executive Chair",
+   "groups": [
+    "board",
+    "team"
+   ],
+   "ini": "MP",
+   "photo": "/people/manoj-paudel-headshot.jpg",
+   "areas": [
+    "investment",
+    "environment"
+   ],
+   "bio": "Economist (MSc, London School of Economics). Founder and Executive Chair, Aadhyanta Fund Management. Has advised Ministers, MPs, the Prime Minister’s Office, the Investment Board Nepal and the industry and infrastructure ministries. Co-founder of Innovate Next Impact, The Asia Foundation’s implementing partner under SNGP Phase II. Former visiting faculty in international economics, Kathmandu University. Prepared Siddharthanagar Municipality’s economic development strategy and has worked with the Pokhara, Janakpurdham and Butwal city governments."
+  },
+  {
+   "slug": "sambridh-ghimire",
+   "name": "Sambridh Ghimire",
+   "role": "Director, Outreach and Partnerships",
+   "groups": [
+    "board",
+    "team"
+   ],
+   "ini": "SG",
+   "photo": "/people/sambridh-ghimire.jpg",
+   "areas": [
+    "institutions"
+   ],
+   "bio": "Lawyer and governance specialist (BA LLB, National Law School of India University); formerly governance adviser in the Office of the Chief Minister, West Bengal. Former Principal Associate at the Indian Political Action Committee (I-PAC), delivering two flagship governance reforms in West Bengal. Prepared Biratnagar Metropolitan City’s economic development strategy; columnist."
+  },
+  {
+   "slug": "anuj-tiwari",
+   "name": "Dr Anuj Tiwari",
+   "role": "Director",
+   "groups": [
+    "board"
+   ],
+   "ini": "AT",
+   "photo": "/people/anuj-tiwari.png",
+   "areas": [
+    "globalisation"
+   ],
+   "bio": "PhD in International Relations. Works on leadership, entrepreneurship, human rights and migration policy."
+  },
+  {
+   "slug": "tapendra-chand",
+   "name": "Tapendra Chand",
+   "role": "Director",
+   "groups": [
+    "board"
+   ],
+   "ini": "TC",
+   "photo": "/people/tapendra-chand.png",
+   "areas": [
+    "investment",
+    "environment"
+   ],
+   "bio": "Renewable energy and PPP specialist (MSc Energy Systems, FH Aachen). Managed solar and hydropower projects at the Investment Board Nepal (2018–24) and now supports it as a PwC solar expert. Chair, Janaki Energy."
+  },
+  {
+   "slug": "nischal-bhandari",
+   "name": "Nischal Singh Bhandari",
+   "role": "Director",
+   "groups": [
+    "board"
+   ],
+   "ini": "NB",
+   "photo": "/people/nischal-bhandari-headshot.jpg",
+   "areas": [],
+   "bio": "Partnerships and communications specialist in strategic communication, stakeholder engagement and ESG. Has advised the Investment Board Nepal and the infrastructure ministry on recent policy reforms."
+  },
+  {
+   "slug": "manasvi-koirala",
+   "name": "Manasvi Koirala",
+   "role": "Director",
+   "groups": [
+    "board"
+   ],
+   "ini": "MK",
+   "areas": [],
+   "bio": "Lawyer (BA LLB, WB National University of Juridical Sciences) advising on foreign investment, energy and corporate law."
+  },
+  {
+   "slug": "sarita-adhikari",
+   "name": "Sarita Adhikari",
+   "role": "Head of Finance and Administration",
+   "groups": [
+    "team"
+   ],
+   "ini": "SA",
+   "areas": [],
+   "bio": "Qualified Chartered Accountant (ICAN), sixth in Nepal in CAP-I (2018). Five years in NFRS financial reporting, audit and financial controls, including bank and insurance audits at SAR Associates."
+  },
+  {
+   "slug": "manisha-gadtaula",
+   "name": "Manisha Gadtaula",
+   "role": "Researcher",
+   "groups": [
+    "team"
+   ],
+   "ini": "MG",
+   "areas": [
+    "human-development"
+   ],
+   "bio": "Economist (MA Economics, Tribhuvan University). Former research assistant at the Policy Research Institute (2022–23) and counsellor at the Federation of Women Entrepreneurs’ Associations of Nepal; teaches economics."
+  },
+  {
+   "slug": "rewat-karki",
+   "name": "Dr Rewat Bahadur Karki",
+   "role": "Adviser, economic and financial policy",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "RK",
+   "areas": [
+    "investment"
+   ],
+   "bio": "Economist; former Chairman of Rastriya Banijya Bank and the Securities Board of Nepal. Consultant to the World Bank, ADB and UNDP; author on growth, poverty reduction and financial-sector development."
+  },
+  {
+   "slug": "mahashram-sharma",
+   "name": "Dr Mahashram Sharma",
+   "role": "Adviser, public administration and education",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "MS",
+   "areas": [
+    "institutions",
+    "human-development"
+   ],
+   "bio": "Former Secretary, Government of Nepal, at the Office of the Prime Minister and Council of Ministers. Chaired the National Examination Board (2022–26) and the Citizen Investment Trust (2016–18)."
+  },
+  {
+   "slug": "vijay-kant-karna",
+   "name": "Vijay Kant Karna",
+   "role": "Adviser, diplomacy and federalism",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "VK",
+   "areas": [
+    "globalisation",
+    "institutions"
+   ],
+   "bio": "Former Ambassador of Nepal to Denmark. Executive Chairperson of the Centre for Social Inclusion and Federalism (CESIF); commentator on foreign policy, federalism and India–Nepal relations."
+  },
+  {
+   "slug": "purushottam-ojha",
+   "name": "Purushottam Ojha",
+   "role": "Adviser, trade policy",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "PO",
+   "areas": [
+    "investment",
+    "globalisation"
+   ],
+   "bio": "Former Secretary, Government of Nepal. Shaped Trade Policy 2009 and the Nepal Trade Integration Strategy 2010, and led trade negotiations with India, Bangladesh, China and the United States."
+  },
+  {
+   "slug": "anuja-upadhyay",
+   "name": "Anuja Upadhyay",
+   "role": "Adviser, gender equality and social inclusion",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "AU",
+   "areas": [
+    "human-development"
+   ],
+   "bio": "Social scientist with over 20 years in international development across South Asia, building inclusion into programme design, research and advocacy, including on trafficking and disaster recovery."
+  },
+  {
+   "slug": "krishna-paudel",
+   "name": "Dr Krishna Prasad Paudel",
+   "role": "Adviser, agriculture and natural resources",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "KP",
+   "areas": [
+    "environment"
+   ],
+   "bio": "Agricultural policy analyst and co-founder of ForestAction Nepal, with over 25 years in community-based natural resource management and food security. PhD, University of Reading."
+  },
+  {
+   "slug": "ajay-khanal",
+   "name": "Dr Ajay Bhadra Khanal",
+   "role": "Adviser, research",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "AK",
+   "areas": [
+    "globalisation"
+   ],
+   "bio": "Former editor of The Himalayan Times, programme adviser at The Asia Foundation and research director at CESIF; over 20 years as a journalist on politics and development. PhD, Emory University."
+  },
+  {
+   "slug": "nischala-arjal",
+   "name": "Nischala Arjal",
+   "role": "Adviser, law, human rights and gender justice",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "NA",
+   "areas": [
+    "human-development"
+   ],
+   "bio": "Lawyer (LLM, Public International Law). Has worked with the Max Planck Foundation for International Peace and the Rule of Law, Kathmandu School of Law and FORUM-ASIA on rights and migration policy."
+  },
+  {
+   "slug": "prashant-aryal",
+   "name": "Prashant Aryal",
+   "role": "Adviser, communications and engagement",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "PA",
+   "areas": [],
+   "bio": "Former Editor-in-Chief of Kantipur Television Network and Nepal Magazine (2008–18); founding editor-in-chief of Galaxy 4K TV. Govinda Biyogi Journalism Award (2017)."
+  },
+  {
+   "slug": "busan-prasain",
+   "name": "Busan PKD Prasain",
+   "role": "Associate, public policy and governance",
+   "groups": [
+    "advisers"
+   ],
+   "ini": "BP",
+   "areas": [
+    "institutions"
+   ],
+   "bio": "Public policy specialist (MPP, Blavatnik School of Government, Oxford). Former Senior Program Manager at the National Democratic Institute (2023–25); co-founder of the Daayitwa Fellowship."
+  }
+ ],
+ "publications": [],
+ "site": {
+  "name": "The Institute for Government and Public Affairs",
+  "short": "The Institute",
+  "url": "https://igpa.org.np",
+  "description": "The Institute for Government and Public Affairs is a Kathmandu policy institute working on how government decides and delivers: investment and PPPs, public finance, institutions and inclusive growth, at federal, provincial and local level.",
+  "email": "info@igpa.org.np",
+  "phone": "(+977) 980 814 6317",
+  "phoneHref": "tel:+9779808146317",
+  "address": "Lainchaur, Kathmandu, Nepal",
+  "registration": "A not-for-profit policy institute in Kathmandu. Registered with the Office of the Company Registrar, no. 281260/078/079 (January 2022). PAN 610188925. Member, Social Welfare Council.",
+  "profilePdf": null
+ },
+ "nav": [
+  {
+   "label": "About",
+   "ne": "हाम्रोबारे",
+   "href": "/about",
+   "image": "/work/09-delegation-group.jpg",
+   "blurb": "A not-for-profit policy institute based in Lainchaur, Kathmandu.",
+   "match": [
+    "/about",
+    "/media"
+   ],
+   "children": [
+    [
+     "Who we are",
+     "/about",
+     "Our purpose and background"
+    ],
+    [
+     "How we work",
+     "/about/how-we-work",
+     "Our method and principles"
+    ],
+    [
+     "Governance and compliance",
+     "/about/governance",
+     "Registration and accountability"
+    ],
+    [
+     "Partners",
+     "/about/partners",
+     "Clients, funders and research partners"
+    ],
+    [
+     "Opportunities",
+     "/about/opportunities",
+     "Work with us"
+    ],
+    [
+     "For media",
+     "/media",
+     "Information for journalists"
+    ]
+   ]
+  },
+  {
+   "label": "Team",
+   "ne": "हाम्रो टोली",
+   "href": "/team/board-of-directors",
+   "image": "/work/12-office-visit.jpg",
+   "blurb": "Researchers, practitioners and former senior officials.",
+   "match": [
+    "/team"
+   ],
+   "children": [
+    [
+     "Board of directors",
+     "/team/board-of-directors",
+     "Who governs the Institute"
+    ],
+    [
+     "Advisers and associates",
+     "/team/advisers-and-associates",
+     "Who advises us"
+    ]
+   ]
+  },
+  {
+   "label": "Our work",
+   "ne": "हाम्रो काम",
+   "href": "/our-work",
+   "image": "/work/05-sorting.jpg",
+   "blurb": "Research, dialogue and practical support on how government decides and delivers.",
+   "match": [
+    "/our-work",
+    "/focus"
+   ],
+   "children": [
+    [
+     "Focus areas",
+     "/our-work",
+     "The six areas we research and advise on"
+    ],
+    [
+     "Projects",
+     "/our-work/projects",
+     "Assignments completed and under way"
+    ],
+    [
+     "Where we work",
+     "/our-work/where-we-work",
+     "Federal, provincial and local work"
+    ]
+   ]
+  },
+  {
+   "label": "Publications",
+   "ne": "प्रकाशन",
+   "href": "/publications",
+   "image": "/work/13-budget-presentation.jpg",
+   "blurb": "Research, briefs and commentary, searchable and filterable.",
+   "match": [
+    "/publications",
+    "/commentary"
+   ],
+   "children": [
+    [
+     "All publications",
+     "/publications",
+     "Everything the Institute has published"
+    ],
+    [
+     "Reports and briefs",
+     "/publications?type=Working+paper",
+     "Working papers and policy briefs"
+    ],
+    [
+     "Commentary",
+     "/commentary",
+     "Views and analysis from our team"
+    ]
+   ]
+  },
+  {
+   "label": "Listen and watch",
+   "ne": "सुन्नुहोस् र हेर्नुहोस्",
+   "href": "/listen",
+   "image": "/work/11-data-presentation.jpg",
+   "blurb": "Conversations with the people who make and apply policy.",
+   "match": [
+    "/listen",
+    "/podcast",
+    "/videos"
+   ],
+   "children": [
+    [
+     "Podcast",
+     "/podcast",
+     "How Nepal Decides"
+    ],
+    [
+     "Videos",
+     "/videos",
+     "Short explainers and recorded dialogues"
+    ]
+   ]
+  },
+  {
+   "label": "Events",
+   "ne": "कार्यक्रम",
+   "href": "/events",
+   "image": "/work/16-committee-hall.jpg",
+   "blurb": "Dialogues and roundtables that bring officials, legislators, business and civil society together.",
+   "match": [
+    "/events"
+   ],
+   "children": [
+    [
+     "Upcoming",
+     "/events#upcoming",
+     "What is planned next"
+    ],
+    [
+     "Past events and recordings",
+     "/events#past",
+     "Earlier dialogues and roundtables"
+    ]
+   ]
+  }
+ ],
+ "partners": [
+  [
+   "The Asia Foundation",
+   "Client",
+   "Political economy analysis of child trafficking (2025–26); provincial data needs and policy dialogues (2023)",
+   "/partners/asia-foundation.png"
+  ],
+  [
+   "National Democratic Institute",
+   "Client (NED funding)",
+   "Public procurement of National Pride Projects (2023–24)",
+   "/partners/ndi.png"
+  ],
+  [
+   "Mercy Corps",
+   "Client",
+   "Weather forecasting capacity and communication, SAAN project (2025)",
+   "/partners/mercy-corps.png"
+  ],
+  [
+   "Ministry of Industry, Commerce and Supplies",
+   "Client",
+   "Enterprise growth characteristics study (2022)",
+   "/partners/moics.png"
+  ],
+  [
+   "International Labour Organization",
+   "Funder",
+   "Enterprise growth characteristics study (2022)",
+   "/partners/ilo.png"
+  ],
+  [
+   "Swisscontact",
+   "Client",
+   "Agribusiness in Koshi Province (2023)",
+   "/partners/swisscontact.png"
+  ],
+  [
+   "Heifer",
+   "Client",
+   "Bank Sathi guideline for financial inclusion (2024)",
+   "/partners/heifer.svg"
+  ],
+  [
+   "FACTS Nepal",
+   "Research partner",
+   "Joint venture on provincial data needs (2023)",
+   "/partners/facts-nepal.png"
+  ],
+  [
+   "Aadhyanta",
+   "Research partner",
+   "Koshi agribusiness study (2023); Bank Sathi guideline (2024)",
+   "/partners/aadhyanta.png"
+  ],
+  [
+   "Federation of Nepalese Chambers of Commerce and Industry",
+   "MSME stakeholder",
+   "Close working links on micro, small and medium enterprises",
+   "/partners/fncci.png"
+  ]
+ ],
+ "gallery": [
+  [
+   "19-wrapping",
+   "Two women cutting and packing coloured wrapping at a work table"
+  ],
+  [
+   "01-packaging-line",
+   "Workers in hair covers packing small items around a long table"
+  ],
+  [
+   "02-machinery-worker",
+   "A worker in a mask watching a processing machine"
+  ],
+  [
+   "03-unloading",
+   "A man carrying large sacks from a tractor trailer beside a pond"
+  ],
+  [
+   "04-banana-harvest",
+   "A man carrying bunches of green bananas on his shoulder"
+  ],
+  [
+   "05-sorting",
+   "Women sitting on the floor sorting produce in a storeroom"
+  ],
+  [
+   "06-pickle-making",
+   "Hands filling jars with pickle from a large pan"
+  ],
+  [
+   "07-tea-boiling",
+   "A person tending a large pan of milk over a stove"
+  ],
+  [
+   "08-tea-conveyor",
+   "A man feeding tea leaves onto an inclined conveyor"
+  ],
+  [
+   "10-procurement-presentation",
+   "A presentation on the public procurement of National Pride Projects"
+  ],
+  [
+   "11-data-presentation",
+   "A man presenting charts on a screen to colleagues"
+  ],
+  [
+   "13-budget-presentation",
+   "A speaker explaining a table of projects and budgets"
+  ],
+  [
+   "15-meeting-room",
+   "Participants gathered around a meeting table"
+  ],
+  [
+   "09-delegation-group",
+   "Eight men standing together in an office"
+  ],
+  [
+   "14-officials-group",
+   "A group of officials and researchers after a meeting"
+  ],
+  [
+   "21-team-presentation",
+   "A man presenting a document on a screen to colleagues around a table"
+  ]
+ ],
+ "episodes": [],
+ "videos": [],
+ "events": [
+  {
+   "slug": "provincial-policy-dialogues-2023",
+   "type": "Policy dialogue",
+   "year": 2023,
+   "title": "Provincial policy dialogues on data-driven decision-making",
+   "place": "Madhesh, Lumbini and Karnali",
+   "note": "With FACTS Nepal, for The Asia Foundation.",
+   "project": "provincial-data-needs"
+  },
+  {
+   "slug": "janakpur-literature-festival-2023",
+   "type": "Festival · knowledge partner",
+   "year": 2023,
+   "title": "Janakpur Literature Festival 2023",
+   "place": "Janakpur",
+   "note": "The Institute took part as knowledge partner.",
+   "project": null
+  }
+ ]
+}

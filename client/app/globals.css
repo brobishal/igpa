@@ -1,0 +1,203 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* The site is light only: keep the components' dark: styles from following the visitor's OS setting. */
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  /* Brand tokens from the redesign brief, section 8 */
+  --color-maroon: #981c20;
+  --color-deep: #5c1013;
+  --color-night: #35090b;
+  --color-ink: #1f1f1f;
+  --color-slate: #5f6368;
+  --color-paper: #f6f4f1;
+  --color-rule: #e3ded7;
+  --color-ochre: #c69c3a;
+  --color-blush: #f3dede;
+  --color-cream: #faf8f4;
+  /* Shadows are tinted with the brand reds so no raw colour sits in the components. */
+  --shadow-header: 0 12px 32px -22px rgb(53 9 11 / 0.7);
+  --shadow-menu: 0 30px 40px -30px rgb(53 9 11 / 0.35);
+  --shadow-portrait: 0 14px 28px -14px rgb(53 9 11 / 0.55);
+  --shadow-button: 0 10px 22px -8px rgb(152 28 32 / 0.65);
+  --shadow-button-soft: 0 8px 18px -10px rgb(152 28 32 / 0.5);
+  --font-sans: var(--font-noto-sans), var(--font-noto-sans-ne), system-ui, sans-serif;
+  --font-serif: var(--font-display-src), var(--font-noto-sans-ne), system-ui, sans-serif;
+  --font-display: var(--font-display-src), var(--font-noto-sans-ne), Impact, sans-serif;
+  --font-heading: var(--font-display-src), var(--font-noto-sans-ne), system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f1f1f;
+  --card: #ffffff;
+  --card-foreground: #1f1f1f;
+  --popover: #ffffff;
+  --popover-foreground: #1f1f1f;
+  --primary: #981c20;
+  --primary-foreground: #ffffff;
+  --secondary: #f6f4f1;
+  --secondary-foreground: #1f1f1f;
+  --muted: #f6f4f1;
+  --muted-foreground: #5f6368;
+  --accent: #f6f4f1;
+  --accent-foreground: #981c20;
+  --destructive: #b42318;
+  --border: #e3ded7;
+  --input: #d6d0c7;
+  --ring: #c69c3a;
+  --radius: 0.125rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scroll-padding-top: 7rem; /* keeps focused and linked content clear of the sticky header */
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ochre);
+    outline-offset: 2px;
+  }
+  :lang(ne) {
+    line-height: 1.7;
+    letter-spacing: 0;
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}
+
+/* Line under titles and text links that draws left to right on hover, one row after another on wrapped text. */
+@utility title-line {
+  background: linear-gradient(currentColor, currentColor) no-repeat 0 100% / 0% 2px;
+  padding-bottom: 3px;
+  transition:
+    background-size 0.8s linear,
+    color 0.4s ease;
+  &:hover,
+  :where(.group, .group\/link):hover & {
+    background-size: 100% 2px;
+  }
+}
+
+/* Partner logos on the home page: two copies, so moving half the width loops without a jump. */
+@media (prefers-reduced-motion: no-preference) {
+  .logo-track {
+    animation: logo-slide 40s linear infinite;
+  }
+  .logo-track:hover {
+    animation-play-state: paused;
+  }
+}
+@keyframes logo-slide {
+  to {
+    translate: -50% 0;
+  }
+}
+
+/* Home hero text. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-rise {
+    animation: hero-rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+}
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-fade {
+    animation: hero-fade 0.9s ease both;
+  }
+}
+@keyframes hero-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Brand-red line under the key phrase of the hero heading: draws left to right after the text appears. Without motion it is simply there. */
+.hero-underline {
+  background: linear-gradient(var(--color-primary), var(--color-primary)) left bottom / 100% 0.11em no-repeat;
+  padding-bottom: 0.12em;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-underline {
+    animation: hero-underline 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.7s both;
+  }
+}
+@keyframes hero-underline {
+  from {
+    background-size: 0% 0.11em;
+  }
+}
+
+/* Home hero photo: zooms out from close up, with no fade so the text is readable at once. Ends within 5s, so it needs no pause control. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-zoom {
+    animation: hero-zoom 5s cubic-bezier(0.33, 0, 0.2, 1) both;
+  }
+}
+@keyframes hero-zoom {
+  from {
+    scale: 1.2;
+  }
+}
+
+/* Cards rise into view as they scroll on. Browsers without scroll-driven animation show them as normal. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: hero-rise linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+  }
+}
