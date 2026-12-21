@@ -49,10 +49,10 @@
 
 import type { Metadata } from "next";
 import {
-  Inter,
-  Poppins,
+  DM_Sans,
   Noto_Sans_Devanagari,
 } from "next/font/google";
+import localFont from "next/font/local";
 
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
@@ -63,17 +63,22 @@ import { SITE } from "@/content/site";
 import "./globals.css";
 
 // English body and navigation
-const sans = Inter({
+const sans = DM_Sans({
   variable: "--font-noto-sans",
   subsets: ["latin"],
   display: "swap",
 });
 
-// English headings and hero (matches the old site)
-const display = Poppins({
+// English headings and hero
+const display = localFont({
   variable: "--font-display-src",
-  subsets: ["latin"],
-  weight: ["200", "500", "600", "700", "800"],
+  src: [
+    { path: "./fonts/Captura-Light.ttf", weight: "300", style: "normal" },
+    { path: "./fonts/Captura-Regular.ttf", weight: "400", style: "normal" },
+    { path: "./fonts/Captura-Bold.ttf", weight: "700", style: "normal" },
+    { path: "./fonts/Captura-Heavy.ttf", weight: "800", style: "normal" },
+    { path: "./fonts/Captura-Black.ttf", weight: "900", style: "normal" },
+  ],
   display: "swap",
 });
 

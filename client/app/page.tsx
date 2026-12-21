@@ -7,6 +7,7 @@ export default function Home() {
     <>
       <Hero />
       <Stats />
+      <Partners />
       <Latest />
       <FocusAreas />
       <Flagship />
@@ -14,7 +15,6 @@ export default function Home() {
       <ListenWatch />
       <Team />
       <Events />
-      <Partners />
       <Newsletter />
     </>
   );

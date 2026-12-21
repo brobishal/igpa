@@ -12,8 +12,8 @@ export function LogoSlider({ children }: { children?: React.ReactNode }) {
           {[0, 1].map((copy) => (
             <ul key={copy} aria-hidden={copy === 1} className={copy ? "flex motion-reduce:hidden" : "flex motion-reduce:flex-wrap motion-reduce:justify-center"}>
               {PARTNERS.map(([name, , , logo]) => (
-                <li key={name} className="grid min-h-36 w-60 shrink-0 place-items-center p-3 text-center text-base font-semibold text-slate">
-                  {logo ? <Image src={logo} alt={name} width={400} height={200} sizes="240px" loading="eager" className="h-auto w-full" /> : name}
+                <li key={name} className="grid min-h-28 w-60 shrink-0 place-items-center px-2 py-3 text-center text-base font-semibold text-slate">
+                  {logo ? <Image src={logo} alt={name} width={400} height={200} sizes="240px" loading="eager" className="h-16 w-auto max-w-full object-contain md:h-20" /> : name}
                 </li>
               ))}
             </ul>

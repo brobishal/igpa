@@ -9,7 +9,7 @@ import { Eyebrow } from "./blocks";
 
 const LISTS = [["monthly", "Monthly digest"], ["publications", "New publications"], ["events", "Events"]] as const;
 
-export function Newsletter() {
+export function Newsletter({ tone = "paper" }: { tone?: "paper" | "white" }) {
   const [status, setStatus] = useState<{ ok: boolean; message: string } | null>(null);
   const [sending, setSending] = useState(false);
 
@@ -34,7 +34,7 @@ export function Newsletter() {
   }
 
   return (
-    <section className="bg-paper py-14 md:py-20">
+    <section className={tone === "paper" ? "bg-paper py-14 md:py-20" : "bg-white py-14 md:py-20"}>
       <div className="wrap">
         <div className="grid gap-10 border-t-2 border-maroon pt-8 lg:grid-cols-2">
           <div>

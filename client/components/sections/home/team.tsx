@@ -10,7 +10,7 @@ const EXPERTS = ["manoj-paudel", "sambridh-ghimire", "anuj-tiwari", "tapendra-ch
 export function Team() {
   const more = PEOPLE.length - EXPERTS.length;
   return (
-    <Band>
+    <Band tone="paper">
       <SectionHead eyebrow="Leadership" title="Our board of directors" href="/team/board-of-directors" linkText="Meet the board" />
       <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3 lg:grid-cols-6">
         {EXPERTS.map((slug) => <PersonCard key={slug} person={getPerson(slug)!} />)}

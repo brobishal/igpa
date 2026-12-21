@@ -23,7 +23,7 @@ export function Hero() {
 
         <div className="relative flex flex-1 items-end px-5 pt-24 pb-8 lg:items-center lg:py-12 [@media(min-width:64rem)_and_(max-height:50rem)]:py-6 md:px-8 lg:flex-1 lg:pr-12 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))]">
           <div className="max-w-3xl">
-            <h1 className="font-display text-[clamp(2.125rem,9.5vw,2.75rem)] leading-[1.05] text-paper font-extrabold tracking-tight drop-shadow-[0_2px_12px_rgb(0_0_0/0.45)] md:text-5xl lg:text-6xl">
+            <h1 className="font-display text-[clamp(2.125rem,9.5vw,2.75rem)] leading-[1.05] text-paper font-bold tracking-normal drop-shadow-[0_2px_12px_rgb(0_0_0/0.45)] md:text-5xl lg:text-6xl">
               We work on how government{" "}
               <span className="block font-extralight text-white ">decides and delivers.</span>
             </h1>
@@ -41,7 +41,7 @@ export function Hero() {
                 href="/our-work"
                 className={cn(
                   buttonVariants(),
-                  "group/button relative overflow-hidden duration-300 before:pointer-events-none before:absolute before:inset-y-0 before:-left-1/2 before:w-1/3 before:-skew-x-12 before:-translate-x-full before:bg-linear-to-r before:from-transparent before:via-white/30 before:to-transparent before:opacity-0 before:transition-all before:duration-700 hover:-translate-y-0.5 hover:shadow-button hover:before:translate-x-[450%] hover:before:opacity-100 motion-reduce:before:hidden motion-reduce:hover:translate-y-0 h-12 justify-center gap-2 rounded-sm bg-white px-7 text-base font-semibold text-maroon hover:bg-primary hover:text-white",
+                  "group/button relative overflow-hidden duration-300 before:pointer-events-none before:absolute before:inset-y-0 before:-left-1/2 before:w-1/3 before:-skew-x-12 before:-translate-x-full before:bg-linear-to-r before:from-transparent before:via-white/30 before:to-transparent before:opacity-0 before:transition-all before:duration-700 hover:-translate-y-0.5 hover:shadow-button hover:before:translate-x-[450%] hover:before:opacity-100 motion-reduce:before:hidden motion-reduce:hover:translate-y-0 h-12 justify-center gap-2 rounded-sm bg-primary px-7 text-base font-semibold text-white hover:bg-white hover:text-maroon",
                 )}
               >
                 See our work <ArrowRight className="transition-transform group-hover/button:translate-x-1 " aria-hidden="true" />

@@ -5,7 +5,7 @@ import { EVENTS } from "@/content/site";
 export function Events() {
   const events = EVENTS.map(({ slug, type, year, title, place }) => ({ slug, type, year, title, place }));
   return (
-    <Band tone="paper">
+    <Band>
       <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
         <div>
           <Eyebrow>Events</Eyebrow>

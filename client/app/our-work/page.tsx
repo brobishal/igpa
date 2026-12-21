@@ -25,7 +25,7 @@ export default function OurWork() {
 
   return (
     <>
-      <PageHero banner={{ src: "/hero/kathmandu-valley-sunrise.webp", position: "object-bottom" }} crumbs={[{ label: "Our work" }]}title="Six focus areas, one question: how government decides and delivers" lead="Each area brings together our research, dialogue and support to government, with the people who lead it." />
+      <PageHero banner={{ src: "/work/16-committee-hall.jpg", position: "object-[50%_60%]" }} crumbs={[{ label: "Our work" }]}title="Six focus areas, one question: how government decides and delivers" lead="Each area brings together our research, dialogue and support to government, with the people who lead it." />
 
       <section aria-label="Our work in numbers" className="border-b bg-white">
         <dl className="wrap grid auto-cols-fr grid-flow-col divide-x divide-border">

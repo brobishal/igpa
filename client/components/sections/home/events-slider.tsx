@@ -63,7 +63,7 @@ export function EventsSlider({ events }: { events: EventItem[] }) {
       className="flex gap-3"
     >
       {/* Viewport: 3 cards of 8rem with 1rem gaps. */}
-      <div className="h-[26rem] min-w-0 flex-1 overflow-hidden">
+      <div className="min-w-0 flex-1 overflow-hidden" style={{ height: `${Math.min(n, VISIBLE) * 9 - 1}rem` }}>
         <ul
           className={`${animate ? "transition-[translate] duration-500 ease-in-out motion-reduce:transition-none" : ""}`}
           style={{ translate: `0 calc(${idx} * -9rem)` }}

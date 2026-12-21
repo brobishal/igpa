@@ -7,7 +7,7 @@ export function Latest() {
   // Projects fill the places that publications do not.
   const projects = projectsByDate().slice(0, 4 - [newest, next].filter(Boolean).length);
   return (
-    <Band>
+    <Band tone="paper">
       <SectionHead eyebrow="Latest" title="New from the Institute" text={newest ? "Recent research, commentary and assignments." : "Recent assignments."} href={newest ? "/publications" : "/our-work/projects"} linkText={newest ? "All publications" : "All projects"} />
       <div className="grid gap-x-8 gap-y-12 sm:grid-cols-2">
         {newest && <PublicationCard item={newest} />}
