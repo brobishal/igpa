@@ -10,10 +10,10 @@ const STATS = [
 
 export function Stats() {
   return (
-    <div className="border-b">
+    <div className="border-b bg-paper">
       <dl className="wrap grid grid-cols-2 gap-x-8 lg:grid-cols-4">
         {STATS.map(([n, label]) => (
-          <div key={label} className="flex flex-col-reverse justify-end py-8">
+          <div key={label} className="flex flex-col-reverse justify-end py-6 md:py-7">
             <dt className="mt-2 text-sm text-slate">{label}</dt>
             <dd className="font-serif text-4xl font-bold text-maroon md:text-5xl"><CountUp value={n} /></dd>
           </div>
