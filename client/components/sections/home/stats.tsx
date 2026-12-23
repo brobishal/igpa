@@ -2,7 +2,7 @@ import { CountUp } from "@/components/sections/home/count-up";
 import { PEOPLE } from "@/lib/content";
 
 const STATS = [
-  ["7", "major assignments since 2022"],
+  ["8", "major assignments since 2022"],
   ["4", "provincial governments engaged"],
   ["425+", "enterprises surveyed on three corridors"],
   [String(PEOPLE.length), "board members, staff and advisers"],

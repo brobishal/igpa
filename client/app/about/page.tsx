@@ -64,7 +64,7 @@ export default function About() {
           <Image quality={90} src="/work/12-office-visit.jpg" alt="Four men standing together in a government office" width={1920} height={1080} sizes="(min-width: 768px) 35vw, 100vw" className="aspect-video w-full object-cover md:mt-48" />
         </div>
         <div className="wrap mt-20 md:mt-28">
-          <p className="ml-auto max-w-2xl font-serif text-2xl leading-snug md:text-4xl">Seven major assignments since 2022, with federal ministries, four provincial governments and development partners.</p>
+          <p className="ml-auto max-w-2xl font-serif text-2xl leading-snug md:text-4xl">Eight major assignments since 2022, with federal ministries, four provincial governments and development partners.</p>
         </div>
       </section>
 

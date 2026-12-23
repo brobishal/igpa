@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Where we work", description: "Federa
 const LEVELS = [
   ["Federal", "Ministry of Industry, Commerce and Supplies; National Pride Projects across ministries; Nepal’s hydrological and meteorological services."],
   ["Provincial", "The provincial governments of Koshi, Madhesh, Lumbini and Karnali."],
-  ["Local", "Fieldwork in Sindhupalchowk, Pokhara, Nepalgunj and Kathmandu."],
+  ["Local", "Damak, Mithila, Bhimeshwar, Waling, Tansen, Birendranagar and Tikapur municipalities; Biratnagar Metropolitan City; Siddharthanagar Municipality. Fieldwork also in Sindhupalchowk, Pokhara, Nepalgunj and Kathmandu."],
   ["Economic corridors", "Koshi Highway (Sunsari–Morang–Dharan), Siddhartha Highway (Rupandehi–Kaski), Mahendra Highway (Jhapa–Chitwan)."],
 ];
 

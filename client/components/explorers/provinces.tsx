@@ -7,13 +7,13 @@ import { PROJECTS, projectHref } from "@/lib/content";
 
 // The seven provinces, with the projects that record work in each.
 const PROVINCES: [string, string[]][] = [
-  ["Koshi", ["koshi-agribusiness", "enterprise-growth"]],
-  ["Madhesh", ["provincial-data-needs"]],
-  ["Bagmati", ["child-trafficking-pea", "enterprise-growth"]],
-  ["Gandaki", ["child-trafficking-pea", "enterprise-growth"]],
-  ["Lumbini", ["provincial-data-needs", "child-trafficking-pea", "enterprise-growth"]],
-  ["Karnali", ["provincial-data-needs"]],
-  ["Sudurpashchim", []],
+  ["Koshi", ["koshi-agribusiness", "enterprise-growth", "bds-seven-municipalities", "municipal-economic-development-strategies"]],
+  ["Madhesh", ["provincial-data-needs", "bds-seven-municipalities"]],
+  ["Bagmati", ["child-trafficking-pea", "enterprise-growth", "bds-seven-municipalities"]],
+  ["Gandaki", ["child-trafficking-pea", "enterprise-growth", "bds-seven-municipalities"]],
+  ["Lumbini", ["provincial-data-needs", "child-trafficking-pea", "enterprise-growth", "bds-seven-municipalities", "municipal-economic-development-strategies"]],
+  ["Karnali", ["provincial-data-needs", "bds-seven-municipalities"]],
+  ["Sudurpashchim", ["bds-seven-municipalities"]],
 ];
 
 export function ProvinceExplorer() {

@@ -82,6 +82,7 @@ export const PARTNERS = [
   ["Swisscontact", "Client", "Agribusiness in Koshi Province (2023)", "/partners/swisscontact.png"],
   ["Heifer", "Client", "Bank Sathi guideline for financial inclusion (2024)", "/partners/heifer.svg"],
   ["FACTS Nepal", "Research partner", "Joint venture on provincial data needs (2023)", "/partners/facts-nepal.png"],
+  ["Innovate Next Impact Pvt. Ltd.", "Research partner", "Implementing partner of The Asia Foundation under SNGP Phase II", ""],
   ["Aadhyanta", "Research partner", "Koshi agribusiness study (2023); Bank Sathi guideline (2024)", "/partners/aadhyanta.png"],
   ["Federation of Nepalese Chambers of Commerce and Industry", "MSME stakeholder", "Close working links on micro, small and medium enterprises", "/partners/fncci.png"],
 ] as const;

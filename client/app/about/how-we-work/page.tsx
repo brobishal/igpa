@@ -12,9 +12,9 @@ const METHODS = [
 ];
 const BRING = [
   ["Insight into MSMEs", "Close working links with MSME stakeholders, including the Federation of Nepalese Chambers of Commerce and Industry (FNCCI) and the Federation of Women Entrepreneurs’ Associations of Nepal (FWEAN), as well as local government agencies and academic institutions."],
-  ["Governance at every level", "Experience with provincial and federal governments in Nepal. Members of our team have also prepared municipal economic development strategies, and designed and implemented governance tools in several states of India."],
+  ["Governance at every level", "Experience with local, provincial and federal governments in Nepal. Members of our team have also prepared municipal economic development strategies, and designed and implemented governance tools in several states of India."],
   ["Research and analysis", "Members of our team have worked with the Ministry of Finance, the Ministry of Industry, Commerce and Supplies, the Ministry of Health and Population, the Ministry of Physical Infrastructure and Transport, OPMCM, the World Bank, WHO, CBM, ICF-NURP and ICIMOD. We design, run and monitor qualitative, quantitative, experimental and non-experimental research."],
-  ["Lean management and collaboration", "A lean administration and strong project-cycle management, bringing in industry leaders, sectoral experts, academics and civil society as each assignment requires."],
+  ["Lean management and collaboration", "A lean administration and strong project-cycle management, bringing in industry leaders, sectoral experts, academics and civil society as each assignment requires, to deliver research tailored to the client’s needs."],
 ];
 
 export default function HowWeWork() {
